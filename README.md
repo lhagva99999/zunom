@@ -1,0 +1,2 @@
+# zunom
+zunom tarhi cpu
